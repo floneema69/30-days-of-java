@@ -31,3 +31,9 @@ hs_err_pid*
 
 # Generated files
 .idea/**/contentModel.xml
+
+# IntelliJ build output
+out/
+
+# IntelliJ IDEA project settings
+.idea/
