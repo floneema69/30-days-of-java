@@ -31,3 +31,10 @@ hs_err_pid*
 
 # Generated files
 .idea/**/contentModel.xml
+
+# IntelliJ build output
+out/
+
+# Local IDE files
+.idea/kotlinc.xml
+.idea/libraries/
