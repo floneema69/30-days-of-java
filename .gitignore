@@ -35,6 +35,5 @@ hs_err_pid*
 # IntelliJ build output
 out/
 
-# Local IDE files
-.idea/kotlinc.xml
-.idea/libraries/
+# IntelliJ IDEA project settings
+.idea/
